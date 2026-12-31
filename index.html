@@ -241,7 +241,7 @@ const objs=[
  {id:'chicken',x:180,y:650,r:55,label:'Chicken'},
  {id:'cow',x:700,y:760,r:75,label:'Cow'},
  {id:'mabel',x:560,y:560,r:85,label:'Mabel'},
- {id:'seth',x:645,y:300,r:60,label:'Seth'},
+ {id:'seth',x:645,y:282,r:60,label:'Seth'},
  {id:'scarecrow',x:250,y:380,r:50,label:'Scarecrow'},
  {id:'signGate',x:520,y:1015,r:55,label:'Sign: to Market'},
  {id:'signHome',x:1080,y:1600,r:55,label:'Sign: to Farm'},
@@ -266,7 +266,7 @@ const objs=[
 // Outdoor villagers wander a small patch, pause, and turn to face Marcy when she is near.
 const NPC_WALK={
  mabel:{kind:'mabel',label:'Mabel',x:560,y:560,hx:560,hy:560,r:75,dir:-1,ph:0.4,wait:1200,tx:560,ty:560,moving:false},
- seth:{kind:'seth',label:'Seth',x:645,y:300,hx:645,hy:300,r:45,dir:-1,ph:0.9,wait:900,tx:645,ty:300,moving:false},
+ seth:{kind:'seth',label:'Seth',x:645,y:282,hx:645,hy:282,r:45,dir:-1,ph:0.9,wait:900,tx:645,ty:282,moving:false},
  keeper:{kind:'keeper',label:'Keeper (probably)',x:1150,y:1868,hx:1150,hy:1868,r:60,dir:-1,ph:1.7,wait:800,tx:1150,ty:1868,moving:false},
  ranchhand:{kind:'ranchhand',label:'Ranch hand',x:590,y:1905,hx:590,hy:1905,r:70,dir:-1,ph:2.6,wait:400,tx:590,ty:1905,moving:false},
  violet:{kind:'violet',label:'Violet',x:800,y:1870,hx:800,hy:1870,r:65,dir:1,ph:3.4,wait:1600,tx:800,ty:1870,moving:false},
@@ -1357,7 +1357,7 @@ function person(x,y,hair,cloth,hero,kind,state){
   ctx.fillStyle='#6e5230';ctx.beginPath();ctx.arc(0,-41+hy,23.5,Math.PI,0);ctx.fill();
   ctx.fillStyle='#c9a35c';ctx.beginPath();ctx.arc(0,-39+hy,23,Math.PI*1.04,Math.PI*1.96);ctx.fill();
   for(let i=0;i<6;i++){ctx.beginPath();
-   ctx.moveTo(-21+i*8.4,-50+hy);ctx.lineTo(-16.5+i*8.4,-41-(i%2)*4+hy);
+   ctx.moveTo(-21+i*8.4,-50+hy);ctx.lineTo(-16.5+i*8.4,-45-(i%2)*3+hy);
    ctx.lineTo(-11+i*8.4,-50+hy);ctx.fill();}
   ctx.strokeStyle='#8a6a34';ctx.lineWidth=2.2;
   for(let i=0;i<5;i++){ctx.beginPath();
