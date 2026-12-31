@@ -61,7 +61,16 @@ button:disabled{opacity:.55}
 .cycle i{position:absolute;top:1px;font-style:normal;font-size:11px;line-height:15px;transform:translateX(-50%)}
 #moveBar{position:fixed;left:8px;right:8px;top:calc(46px + env(safe-area-inset-top));max-width:400px;margin:auto;z-index:8;display:none}
 #moveBar button{background:linear-gradient(#ffd7ea,#ffb7d5);border-color:#e88ab5}
-</style></head><body><div id="wrap">
+</style><!-- Google tag (gtag.js) — same GA4 property as NER site, split by hostname/path -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S317MVP9H0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S317MVP9H0');
+  gtag('event','game_open',{game_name:'marcy_farm'});
+</script>
+</head><body><div id="wrap">
 <div id="hud"></div><canvas id="game"></canvas><div id="msg">Tap to walk. Tap things to use them. Market is out of town: south gate, east, then south.</div>
 <div id="actions"></div></div>
 <div id="sceneBg"><div id="scenePortrait"><img id="sceneImg" alt=""></div></div><div id="moveBar"><button id="moveDone">✕ Done decorating — exit move mode</button></div><div id="panel"></div><div id="dlg"><div id="dlgPortrait"><img id="dlgImg" alt=""></div><div id="dlgBox"><h3 id="dlgName"></h3><p id="dlgText"></p><div class="dlgBtns"><button id="dlgQuest"></button><button id="dlgBtn">Next ▸</button></div><div id="dlgCtl"><span id="ctlHist">History</span><span id="ctlSkip">Skip</span><span id="ctlAuto">Auto</span><span id="ctlSave">Save</span><span id="ctlLoad">Load</span><span id="ctlSet">Settings</span><span>▸</span></div></div></div>
