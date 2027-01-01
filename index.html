@@ -7,6 +7,7 @@
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="apple-touch-icon-precomposed" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <meta name="apple-mobile-web-app-title" content="Marcy's Farm">
 <!-- Google tag (gtag.js) — same GA4 property as NER site, split by hostname/path -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-S317MVP9H0"></script>
@@ -326,7 +327,7 @@ function stepNPCs(dt){if(scene)return;const now=performance.now();pairCooldown-=
     a.bubble=Math.random()<0.18?'…':'💬';b.bubble=Math.random()<0.3?'♥':'💬';a.bubbleUntil=b.bubbleUntil=now+2600;
     pairCooldown=9000;
     if(!S.gossip&&gossipCooldown<=0&&Math.random()<0.55){
-     S.gossip={from:ks[i],to:ks[j],stage:'tell',day:S.day};gossipCooldown=60000;
+     const IDMAP={violet:'town1',ruth:'town2',silas:'town3',moss:'town4'};S.gossip={from:IDMAP[ks[i]]||ks[i],to:IDMAP[ks[j]]||ks[j],stage:'tell',day:S.day};gossipCooldown=60000;
      a.seek=true;npcRoute(a,{x:Math.max(80,Math.min(W-80,S.px+70)),y:Math.max(300,Math.min(H-80,S.py+40))});
      if(S.py<GATE.y)npcRoute(a,{x:450,y:340}); // porch, never her field
     }
